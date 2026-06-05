@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPM Clicker</title>
+    <style>
+        body { 
+            background: #111; 
+            color: white; 
+            text-align: center; 
+            font-family: sans-serif; 
+            margin-top: 50px; 
+            user-select: none;
+        }
+        .coin { 
+            width: 200px; 
+            height: 200px; 
+            background: gold; 
+            border-radius: 50%; 
+            margin: 50px auto; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: 60px; 
+            cursor: pointer; 
+            box-shadow: 0 0 25px rgba(255,215,0,0.6); 
+            transition: transform 0.1s;
+        }
+        .coin:active { 
+            transform: scale(0.92); 
+        }
+    </style>
+</head>
+<body>
+    <h1>CPM CLICKER</h1>
+    <div id="score" style="font-size: 60px; font-weight: bold; margin-bottom: 20px; color: gold;">0</div>
+    <div class="coin" onclick="clickCoin()">🪙</div>
+
+    <script>
+        let score = 0;
+        function clickCoin() {
+            score++;
+            document.getElementById('score').innerText = score;
+        }
+    </script>
+</body>
+</html>
